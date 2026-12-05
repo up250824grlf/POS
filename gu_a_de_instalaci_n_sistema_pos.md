@@ -1,7 +1,4 @@
 # Guía de Instalación Paso a Paso: Sistema Integral POS — «La Taquería Tradicional»
-
-Esta guía detalla cómo instalar, configurar y ejecutar desde cero el **Sistema Integral de Punto de Venta (POS), Comandas KDS y Control de Inventario** en una computadora con sistema operativo Windows.
-
 ---
 
 ## 📋 Requisitos Previos
